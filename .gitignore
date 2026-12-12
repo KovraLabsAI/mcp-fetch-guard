@@ -1,0 +1,28 @@
+# local work: venvs, installs, scratch
+.work/
+.venv/
+venv*/
+node_modules/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# secrets never go in this repo
+.env
+.env.*
+*.pem
+*.key
+.npmrc
+.pypirc
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/settings.json
+
+# video production files (reel drafts, SFX links) stay out of the tool repo
+reel/
+reel-*/
