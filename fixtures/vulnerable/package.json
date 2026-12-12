@@ -1,0 +1,7 @@
+{
+  "name": "agent-app-vulnerable",
+  "private": true,
+  "dependencies": {
+    "@modelcontextprotocol/server-filesystem": "^2026.7.4"
+  }
+}
