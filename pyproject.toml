@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-fetch-guard"
+version = "0.1.0"
+description = "Find MCP server versions fixed in modelcontextprotocol/servers v2.8.0, and reproduce the mcp-server-fetch encoded-bytes bug on localhost."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Kovra Labs" }]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/KovraLabsAI/mcp-fetch-guard"
+
+[project.scripts]
+mcp-fetch-guard = "mcp_fetch_guard.cli:main"
+
+[tool.setuptools]
+packages = ["mcp_fetch_guard"]
